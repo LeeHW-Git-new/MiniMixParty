@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c64e795f43d418644aec4bcd9202062c, type: 3}
+  m_Name: UT_Player_Basic
+  m_EditorClassIdentifier: 
+  DisplayName: Unit
+  Team: 0
+  Prefab: {fileID: 5085279984219310101, guid: 7069c4c78db4dde4291b2683cb781866, type: 3}
+  MaxHp: 10
+  AttackDamage: 1
+  AttackInterval: 1
+  MoveSpeed: 1.5
+  AttackRange: 0.8
+  Cost: 10
+  RewardOnKill: 5

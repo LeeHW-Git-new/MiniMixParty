@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags: []
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - BackgroundFar
+  - BackgroundMid
+  - BackgroundNear
+  - Ground
+  - Player
+  - Obstacle
+  - PlayerUnit
+  - EnemyUnit
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: BackgroundFar
+    uniqueID: 3884124361
+    locked: 0
+  - name: BackgroundMid
+    uniqueID: 2739955669
+    locked: 0
+  - name: BackgroundNear
+    uniqueID: 1892621215
+    locked: 0
+  - name: Ground
+    uniqueID: 2006762321
+    locked: 0
+  - name: Player
+    uniqueID: 3393236325
+    locked: 0
+  - name: Obstacle
+    uniqueID: 4084079709
+    locked: 0
+  - name: UI
+    uniqueID: 2598150611
+    locked: 0
+  m_RenderingLayers:
+  - Default

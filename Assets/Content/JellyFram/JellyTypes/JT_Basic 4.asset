@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8779a0917761f6a47be1f5a750f7de4b, type: 3}
+  m_Name: JT_Basic 4
+  m_EditorClassIdentifier: 
+  DisplayName: Jelly
+  Prefab: {fileID: 482400874980245420, guid: 415d684050c67784fb7590241a0b2a94, type: 3}
+  Sprite: {fileID: 0}
+  GrowIntervalSeconds: 2
+  MaxStage: 3
+  BaseValue: 30
+  ValuePerStage: 5
+  SpawnWeight: 10
